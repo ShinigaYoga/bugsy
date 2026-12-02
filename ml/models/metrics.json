@@ -1,0 +1,75 @@
+{
+  "smell": {
+    "macro_f1": 0.9309397393532097,
+    "confusion": [
+      [
+        581,
+        5
+      ],
+      [
+        4,
+        30
+      ]
+    ],
+    "importances": {
+      "loc": 0.373,
+      "cyclomatic": 0.194,
+      "n_assign": 0.117,
+      "n_calls": 0.099,
+      "max_nesting": 0.06,
+      "dup_ratio": 0.051,
+      "n_params": 0.036,
+      "comment_ratio": 0.028,
+      "bool_ops": 0.02,
+      "avg_line_len": 0.01,
+      "n_returns": 0.007,
+      "short_names": 0.003,
+      "magic_numbers": 0.002,
+      "has_docstring": 0.001,
+      "long_lines": 0.0,
+      "bare_except": 0.0,
+      "uses_global": 0.0
+    }
+  },
+  "risk": {
+    "macro_f1": 0.5729514802627564,
+    "confusion": [
+      [
+        116,
+        14,
+        10
+      ],
+      [
+        9,
+        34,
+        174
+      ],
+      [
+        17,
+        25,
+        221
+      ]
+    ],
+    "importances": {
+      "file_commits": 0.41,
+      "file_authors": 0.315,
+      "avg_line_len": 0.057,
+      "loc": 0.04,
+      "n_calls": 0.029,
+      "n_assign": 0.026,
+      "n_params": 0.024,
+      "cyclomatic": 0.017,
+      "n_returns": 0.016,
+      "has_docstring": 0.013,
+      "max_nesting": 0.012,
+      "dup_ratio": 0.011,
+      "comment_ratio": 0.01,
+      "short_names": 0.009,
+      "bool_ops": 0.007,
+      "magic_numbers": 0.006,
+      "long_lines": 0.0,
+      "bare_except": 0.0,
+      "uses_global": 0.0
+    }
+  }
+}
